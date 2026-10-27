@@ -125,3 +125,23 @@
     width: 500px;
     height: 300px;
 }
+.values{
+    display: flex;
+    justify-content: left;
+    gap: 20px;
+    
+}
+.value{
+    display: flex;
+    gap: 10px;
+}
+.value-icon{
+    color: #087bc1;
+    font-size: 30px;
+    font-weight: 700;
+}
+.value-div{
+    display: flex;
+    flex-direction: column;
+    gap: 7px;
+}
