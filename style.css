@@ -5,39 +5,26 @@
     box-sizing: border-box;
 }
 .container{
-    width: 1440px;
+    width: 1200px;
     display: flex;
     justify-content: center;
     align-items: center;
 }
-.hero-section {
-    /* font-family: 'Raleway'; */
-    height: 100vh;
-    /* background-color: #102d50; */
-    /* background-image: url("./assets/img/2.jpg"); */
-    /* background-position: center;
-    background-size: cover;
-    background-repeat: no-repeat; */
-    /* width: 100%; */
-    display: flex;
-    flex-direction: column;
-    justify-content: center;
-    
-}
+
 .navbar {
     display: flex;
     justify-content: space-between;
+    flex-direction: column;
     align-items: center;
+    padding: 50px;
 
     font-size: 24px;
     font-weight: 400;
 
-    width: 1120px;
-    height: 112px;
-
-    margin-left: 160px;
-    margin-right: 160px;
+    width: 100%;
+    height: 200px;
 }
+   
 .nav>a>img {
     width: 240px;
     height: 100px;
@@ -45,7 +32,7 @@
 .nav {
     display: flex;
     justify-content: space-between;
-    width: 1120px;
+    width: 1100px;
     align-items: center;
 }
 .nav-links {
@@ -68,4 +55,73 @@
 .nav-links>li>a:hover {
     border-bottom: 1px solid #102d50;
     /* text-decoration: underline; */
+}
+.main{
+    width: 100%;
+    display: flex;
+        flex-direction: column;
+    align-items: center;
+}
+.content{
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    /* margin-top: 100px; */
+    width: 1100px;
+}
+.definition{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 100%;
+    gap: 80px;
+}
+.definition-text {
+    /* width: 600px;
+    height: 400px; */
+    border-radius: 30px;
+    gap: 50px;
+    padding: 70px 0px ;
+    background-color: white;
+    color: #102d50;
+    display: flex;
+    justify-content: left;
+    flex-direction: column;
+    /* align-items: center; */
+    text-align: left;
+    gap: 15px;
+}
+.definition-text>.title1 {
+    color: #087bc1;
+    text-transform: uppercase;
+    font-weight: bold;
+}
+.definition-text>.title2 {
+    color: #102d50;
+    /* text-transform: uppercase; */
+    font-weight: bold;
+}
+.button {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 46px;
+    padding: 12px 22px;
+    border: 0;
+    border-radius: 6px;
+    background: #087bc1;
+    color: white;
+    text-decoration: none;
+    font-weight: 700;
+    transition: background .2s, transform .2s;
+    margin-top: 5px;
+    width: 200px;
+}
+.button:hover {
+    background: #102d50;
+}
+.definition-img >img{
+    width: 500px;
+    height: 300px;
 }
