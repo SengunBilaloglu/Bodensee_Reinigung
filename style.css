@@ -470,7 +470,9 @@ h3 {
     .nav {
         flex-direction: row;
         flex-wrap: wrap;
-        gap: 18px;
+        column-gap: 18px;
+        row-gap: 0;
+        align-items: center;
     }
 
     .nav-toggle {
@@ -510,15 +512,25 @@ h3 {
     .nav-links {
         display: none;
         width: 100%;
+        flex-basis: 100%;
         height: auto;
         margin-right: 0;
-        flex-wrap: wrap;
-        justify-content: center;
-        gap: 12px 20px;
+        flex-direction: column;
+        align-items: stretch;
+        justify-content: flex-start;
+        gap: 0;
+        order: 1;
     }
 
     .nav-links.open {
         display: flex;
+    }
+
+    .nav-links>li>a {
+        justify-content: flex-start;
+        width: 100%;
+        padding: 14px 0;
+        border-bottom: 1px solid var(--line);
     }
 
     .content {
@@ -563,11 +575,6 @@ h3 {
     .nav>a>img {
         width: 220px;
         height: auto;
-    }
-
-    .nav-links {
-        flex-direction: column;
-        gap: 10px;
     }
 
     .values {
