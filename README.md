@@ -2,6 +2,12 @@
 
 Static website for Bodensee Reinigung.
 
+## Languages
+
+- HTML
+- CSS
+- JavaScript
+
 ## Sections
 
 - Home
