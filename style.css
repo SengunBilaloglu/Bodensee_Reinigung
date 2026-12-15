@@ -11,7 +11,8 @@
     --line: #dbe5ec;
 }
 .container {
-    width: 1100px;
+    width: calc(100% - 40px);
+    max-width: 1100px;
     display: flex;
     justify-content: center;
     align-items: center;
@@ -35,12 +36,13 @@
 .nav>a>img {
     width: 240px;
     height: 80px;
+    max-width: 100%;
 }
 
 .nav {
     display: flex;
     justify-content: space-between;
-    width: 1100px;
+    width: 100%;
     align-items: center;
 }
 
@@ -52,6 +54,10 @@
     margin-right: 20px;
     text-decoration: none;
     list-style: none;
+}
+
+.nav-toggle {
+    display: none;
 }
 
 .nav-links>li>a {
@@ -80,7 +86,8 @@
     justify-content: center;
     align-items: center;
     /* margin-top: 100px; */
-    width: 1100px;
+    width: calc(100% - 40px);
+    max-width: 1100px;
     gap: 70px;
 }
 
@@ -103,6 +110,8 @@
     display: flex;
     justify-content: left;
     flex-direction: column;
+    flex: 1;
+    min-width: 0;
     /* align-items: center; */
     text-align: left;
 }
@@ -143,6 +152,12 @@
 .definition-img>img {
     width: 400px;
     height: 300px;
+    max-width: 100%;
+    object-fit: cover;
+}
+
+.definition-img {
+    flex: 0 0 400px;
 }
 
 .uber-uns-img>img {
@@ -268,7 +283,8 @@ h3 {
 }
 
 .footer-inner {
-    width: 1100px;
+    width: calc(100% - 40px);
+    max-width: 1100px;
     display: flex;
     justify-content: space-between;
     align-items: center;
@@ -437,5 +453,151 @@ h3 {
 
     .testimonial-slide blockquote {
         font-size: 23px
+    }
+}
+
+@media (max-width: 900px) {
+    .section-class {
+        flex-direction: column;
+        gap: 40px;
+    }
+
+    .definition-text,
+    .definition-img {
+        width: 100%;
+    }
+
+    .definition-img {
+        flex-basis: auto;
+    }
+
+    .definition-img>img {
+        width: 100%;
+        height: auto;
+        max-height: 420px;
+    }
+
+    .values {
+        flex-wrap: wrap;
+    }
+}
+
+@media (max-width: 760px) {
+    .navbar {
+        margin-bottom: 40px;
+    }
+
+    .nav {
+        flex-direction: row;
+        flex-wrap: wrap;
+        gap: 18px;
+    }
+
+    .nav-toggle {
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        gap: 5px;
+        width: 44px;
+        height: 44px;
+        padding: 10px;
+        border: 1px solid var(--line);
+        border-radius: 6px;
+        background: #fff;
+        cursor: pointer;
+    }
+
+    .nav-toggle span {
+        display: block;
+        width: 100%;
+        height: 2px;
+        background: var(--ink);
+        transition: transform .2s, opacity .2s;
+    }
+
+    .nav-toggle[aria-expanded="true"] span:first-child {
+        transform: translateY(7px) rotate(45deg);
+    }
+
+    .nav-toggle[aria-expanded="true"] span:nth-child(2) {
+        opacity: 0;
+    }
+
+    .nav-toggle[aria-expanded="true"] span:last-child {
+        transform: translateY(-7px) rotate(-45deg);
+    }
+
+    .nav-links {
+        display: none;
+        width: 100%;
+        height: auto;
+        margin-right: 0;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 12px 20px;
+    }
+
+    .nav-links.open {
+        display: flex;
+    }
+
+    .content {
+        gap: 50px;
+    }
+
+    .section-class {
+        gap: 32px;
+    }
+
+    .definition-text {
+        gap: 18px;
+    }
+
+    .definition-text>.title2 {
+        font-size: clamp(25px, 8vw, 34px);
+    }
+
+    .service-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-inner {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .footer-inner div {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+}
+
+@media (max-width: 480px) {
+    .container,
+    .content,
+    .footer-inner {
+        width: calc(100% - 32px);
+    }
+
+    .nav>a>img {
+        width: 220px;
+        height: auto;
+    }
+
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+    }
+
+    .values {
+        flex-direction: column;
+    }
+
+    .service-card {
+        padding: 18px;
+    }
+
+    .button {
+        width: 100%;
     }
 }
