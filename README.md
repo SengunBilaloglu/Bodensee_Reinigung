@@ -1,6 +1,6 @@
 # Bodensee Reinigung
 
-Static website for Bodensee Reinigung.
+Static website for a cleaning company actively works in Lindau, Germany named "Bodensee Reinigung".
 
 ## Languages
 
