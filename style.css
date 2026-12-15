@@ -562,6 +562,10 @@ h3 {
         flex-wrap: wrap;
         justify-content: center;
     }
+
+    .contact-list li {
+        justify-content: center;
+    }
 }
 
 @media (max-width: 480px) {
